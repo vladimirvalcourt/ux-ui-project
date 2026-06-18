@@ -1,0 +1,98 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - textbox "Project name" [ref=e6]: My Screenshot Project
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - button "Edit" [ref=e9] [cursor=pointer]
+        - button "Improve" [ref=e10] [cursor=pointer]
+        - button "App Flow" [ref=e11] [cursor=pointer]
+        - button "Screen Compiler" [ref=e12] [cursor=pointer]
+      - generic [ref=e14]: Template
+      - combobox "Template" [ref=e15] [cursor=pointer]:
+        - option "Minimal Clean" [selected]
+        - option "Bold Feature"
+        - option "Premium Editorial"
+        - option "Dark Spotlight"
+        - option "Product Story"
+        - option "Clean Launch Sequence"
+      - button "Toggle preset manager" [ref=e16] [cursor=pointer]:
+        - img [ref=e17]
+        - generic: Manage presets
+    - generic [ref=e19]:
+      - button "Open settings" [ref=e20] [cursor=pointer]:
+        - img [ref=e21]
+        - generic: Settings
+      - button "Toggle theme" [ref=e24] [cursor=pointer]:
+        - img [ref=e25]
+        - generic: Toggle theme
+      - button "Export All Export all slides" [ref=e27] [cursor=pointer]:
+        - img [ref=e28]
+        - generic [ref=e30]: Export All
+        - generic: Export all slides
+    - button "Sign In" [ref=e32] [cursor=pointer]
+  - generic [ref=e34]:
+    - complementary [ref=e35]:
+      - button "Import Images PNG, JPG, WebP up to 10MB" [ref=e37] [cursor=pointer]:
+        - generic [ref=e38]:
+          - img [ref=e39]
+          - generic [ref=e41]: Import Images
+          - generic [ref=e42]: PNG, JPG, WebP up to 10MB
+      - generic [ref=e45]:
+        - button "Select slide 1 with 2 text overlays" [ref=e47] [cursor=pointer]:
+          - generic [ref=e48]:
+            - generic:
+              - generic:
+                - button "Duplicate slide":
+                  - img
+                - button "Delete slide":
+                  - img
+          - generic [ref=e50]:
+            - generic [ref=e51]:
+              - paragraph [ref=e52]: Slide 1
+              - generic [ref=e53]: 2 texts
+            - paragraph [ref=e54]: Welcome to Screenshot Studio
+            - generic [ref=e55]:
+              - generic [ref=e56]: Iphone
+              - generic [ref=e57]: ↕ portrait
+        - button "Select slide 2 with 1 text overlays" [ref=e59] [cursor=pointer]:
+          - generic [ref=e60]:
+            - generic:
+              - generic:
+                - button "Duplicate slide":
+                  - img
+                - button "Delete slide":
+                  - img
+          - generic [ref=e62]:
+            - generic [ref=e63]:
+              - paragraph [ref=e64]: Slide 2
+              - generic [ref=e65]: 1 text
+            - paragraph [ref=e66]: Premium Templates
+            - generic [ref=e67]:
+              - generic [ref=e68]: Iphone
+              - generic [ref=e69]: ↕ portrait
+        - button "Select slide 3 with 2 text overlays" [ref=e71] [cursor=pointer]:
+          - generic [ref=e72]:
+            - generic:
+              - generic:
+                - button "Duplicate slide":
+                  - img
+                - button "Delete slide":
+                  - img
+          - generic [ref=e74]:
+            - generic [ref=e75]:
+              - paragraph [ref=e76]: Slide 3
+              - generic [ref=e77]: 2 texts
+            - paragraph [ref=e78]: Export & Publish
+            - generic [ref=e79]:
+              - generic [ref=e80]: Iphone
+              - generic [ref=e81]: ↕ portrait
+      - button "New Slide" [ref=e83] [cursor=pointer]:
+        - img [ref=e84]
+        - text: New Slide
+    - main [ref=e86]:
+      - generic [ref=e87]:
+        - img [ref=e89]
+        - heading "No Slide Selected" [level=3] [ref=e91]
+        - paragraph [ref=e92]: Upload a screenshot or select a slide from the left panel to start editing.
+    - complementary [ref=e93]:
+      - paragraph [ref=e94]: Select a slide to edit
